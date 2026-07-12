@@ -1,0 +1,14 @@
+{
+  "name": "stellar-live-poll",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Stellar Live Poll — Level 2 Yellow Belt (Soroban Smart Contract + React Frontend)",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "dev": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "contract:build": "cd contracts/vote && cargo build --target wasm32-unknown-unknown --release",
+    "contract:optimize": "cd contracts/vote && stellar contract optimize --wasm target/wasm32-unknown-unknown/release/vote_contract.wasm",
+    "contract:test": "cd contracts/vote && cargo test"
+  }
+}
